@@ -1,0 +1,12 @@
+services:
+  app:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      APP_SECRET: ${APP_SECRET:?Set APP_SECRET to at least 32 characters}
+      CORS_ORIGIN: http://localhost:3000
+    volumes:
+      - app-data:/app/data
+volumes:
+  app-data:

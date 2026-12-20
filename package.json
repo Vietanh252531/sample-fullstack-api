@@ -1,1 +1,14 @@
-{"description":"Sample REST API with token auth and role-based authorization","name":"sample-fullstack-api","scripts":{"start":"node src/server.js","test":"node --test"},"type":"module","version":"1.0.0"}
+{
+  "name": "sample-fullstack-api",
+  "version": "2.0.0",
+  "description": "Production-style full-stack operations dashboard: Node.js REST API, SQLite, JWT-style auth, RBAC, audit log and admin UI",
+  "type": "module",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test",
+    "check": "node --check src/server.js && node --test"
+  },
+  "license": "UNLICENSED"
+}
