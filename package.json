@@ -1,0 +1,1 @@
+{"description":"Sample REST API with token auth and role-based authorization","name":"sample-fullstack-api","scripts":{"start":"node src/server.js","test":"node --test"},"type":"module","version":"1.0.0"}
